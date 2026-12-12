@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="572" viewBox="0 0 1000 572" role="img" aria-label="sc — release build">
+<rect width="1000" height="572" rx="12" fill="#0b1220"/>
+<rect x="0.5" y="0.5" width="999" height="571" rx="11.5" fill="none" stroke="#1e293b"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="44" cy="20" r="6" fill="#ffbd2e"/><circle cx="64" cy="20" r="6" fill="#27c93f"/>
+<text x="500" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#64748b">sc — release build</text>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="15" xml:space="preserve">
+<text x="28" y="62"><tspan fill="#a78bfa">$</tspan><tspan fill="#f1f5f9"> sc selftest</tspan></text>
+<text x="28" y="84" fill="#4ade80">OTP: ok</text>
+<text x="28" y="106" fill="#4ade80">Shamir: ok</text>
+<text x="28" y="128" fill="#4ade80">Hybrid: ok</text>
+<text x="28" y="150" fill="#4ade80">ML-DSA-87: ok</text>
+<text x="28" y="172" fill="#4ade80">selftest passed</text>
+<text x="28" y="194"><tspan fill="#a78bfa">$</tspan><tspan fill="#f1f5f9"> sc info</tspan></text>
+<text x="28" y="216" fill="#94a3b8">profiles:</text>
+<text x="28" y="238" fill="#94a3b8">  OTP      : key = message length; Poly1305 tag = 16 B; Shamir GF(256)</text>
+<text x="28" y="260" fill="#94a3b8">  Hybrid   : ML-KEM-1024 (FIPS 203) + X448 + HKDF-SHA512 + AES-256-GCM</text>
+<text x="28" y="282" fill="#94a3b8">  Sign     : ML-DSA-87 (FIPS 204), detached signatures</text>
+<text x="28" y="304" fill="#94a3b8">  Paranoid : ML-KEM-1024 + FrodoKEM-1344 + X448 + AES-256-GCM</text>
+<text x="28" y="326" fill="#94a3b8">  Dual Sign: ML-DSA-87 + SLH-DSA-256s</text>
+<text x="28" y="348" fill="#94a3b8"></text>
+<text x="28" y="370" fill="#94a3b8">sizes:</text>
+<text x="28" y="392" fill="#94a3b8">  ML-KEM-1024 pk/sk-seed/ct = 1568/64/1568 B</text>
+<text x="28" y="414" fill="#94a3b8">  FrodoKEM-1344 pk/sk/ct    = 21520/43088/21696 B</text>
+<text x="28" y="436" fill="#94a3b8">  X448 pk/sk                = 56/56 B</text>
+<text x="28" y="458" fill="#94a3b8">  AES-256-GCM key/nonce/tag = 32/12/16 B</text>
+<text x="28" y="480" fill="#94a3b8">  ML-DSA-87 vk/seed/sig     = 2592/32/4627 B</text>
+<text x="28" y="502" fill="#94a3b8">  SLH-DSA-256s vk/sk/sig    = 64/128/29792 B</text>
+<text x="28" y="524" fill="#94a3b8">  Paranoid pk/sk            = 25805/43373 B</text>
+</g>
+</svg>

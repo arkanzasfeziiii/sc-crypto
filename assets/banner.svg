@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="sc: Post-quantum file encryption and signatures, with no single point of failure.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#04070a"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a78bfa" stroke-opacity="0.07"/></pattern>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="1000" height="220" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="220" rx="14" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="999" height="219" rx="13.5" fill="none" stroke="#a78bfa" stroke-opacity="0.35"/>
+  <rect x="48" y="58" width="6" height="104" rx="3" fill="url(#bar)"/>
+  <text x="76" y="104" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="44" font-weight="700" fill="#f1f5f9">sc</text>
+  <text x="78" y="138" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#cbd5e1">Post-quantum file encryption and signatures, with no single point of failure.</text>
+  <text x="78" y="168" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" fill="#a78bfa">Rust · ML-KEM-1024 · FrodoKEM-1344 · X448 · ML-DSA-87 · SLH-DSA-256s</text>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">
+    <rect x="806" y="30" width="164" height="26" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="956" y="47" fill="#a78bfa">source: private</text>
+  </g>
+</svg>
